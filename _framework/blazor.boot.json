@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "Absentina.Browser",
   "resources": {
-    "hash": "sha256-OLgdMbJCzu4GbNjnUGupqYdT5kXN3Ni3pli1yaRWy1I=",
+    "hash": "sha256-RhedmM3jiD7Vbo36nOfNNbJfeK1CO97SIqacmahl0TI=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
     },
@@ -18,8 +18,9 @@
     },
     "coreAssembly": {},
     "assembly": {
-      "Absentina.Browser.wasm": "sha256-LZnfvXZyZYZZ3ygB13Acft3qk33Bjr/K06/cNEQimNw=",
-      "Absentina.PaintedGround.wasm": "sha256-dCA3tFPQyQe8jyot5Sr3kRt38uao9uPWjeqZVgxjywI=",
+      "Absentina.Browser.wasm": "sha256-Fqxja5R0I5UVnobmsG4aDApTlLcR3vxCH3oGB2zUpOY=",
+      "Absentina.PaintedGround.wasm": "sha256-2bXDbPewuZ8MwcdZIpRdo01vJouIaE+Cxq52K+SA8MA=",
+      "BouncyCastle.Cryptography.wasm": "sha256-8mC7APSsGs0FMkkEBHWl0o0EX6jNdVFctGXNUF+1Em4=",
       "Kni.Platform.wasm": "sha256-qgtEE6LYU+gp62P1kHUSkjQslbhyT7kUKwmyC+Jop6s=",
       "Microsoft.AspNetCore.Authorization.wasm": "sha256-idviF4Z/dpCh8y5AFdxYpPFAxvTsPn6uOyIq9UqieUI=",
       "Microsoft.AspNetCore.Components.Forms.wasm": "sha256-xYQoyW/adc+8xnLkWSbrmmV0uVU+b7fLwv4pVtBipcg=",
