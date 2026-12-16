@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "Absentina.Browser",
   "resources": {
-    "hash": "sha256-DFE7HiEGSXRUDls4O0il315C4sRsFetwhXDPvVMpvO0=",
+    "hash": "sha256-aOarLC/5/xgw4azGTbZCWhg94hP4eUCeyMlDPUSLa7A=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-rT+rYeBIdExyJoLdNWV57twr14NEmWnS/dDMBnkdU9I="
     },
@@ -9,7 +9,7 @@
       "dotnet.runtime.js": "sha256-yfeZF+44sm5Vmntzx5cJUWTQnreqOew1wNJPII7IWP4="
     },
     "wasmNative": {
-      "dotnet.native.wasm": "sha256-BZK/KIrB3EPcICZ1838lNROVq3qZIEiPm8E11wwyRkk="
+      "dotnet.native.wasm": "sha256-1/dCzfOu1ET//O7HFRbIp7sSrb68crIZP3L1Sc4lte4="
     },
     "icu": {
       "icudt_CJK.dat": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -18,7 +18,7 @@
     },
     "coreAssembly": {},
     "assembly": {
-      "Absentina.Browser.wasm": "sha256-u8EDTjkYG0/HKHMgcKskcUvFu2D+V3TIMZZtFBabaRw=",
+      "Absentina.Browser.wasm": "sha256-ZUdPVQi4EtgW0mMtyAw2TlFm1D2EfjtTcUE71hLuyyc=",
       "Absentina.PaintedGround.wasm": "sha256-aIFGSEopseRvOuhk+Bw1jVvUPgJPNJLn3t66hs52mRQ=",
       "BouncyCastle.Cryptography.wasm": "sha256-8mC7APSsGs0FMkkEBHWl0o0EX6jNdVFctGXNUF+1Em4=",
       "Kni.Platform.wasm": "sha256-qgtEE6LYU+gp62P1kHUSkjQslbhyT7kUKwmyC+Jop6s=",
