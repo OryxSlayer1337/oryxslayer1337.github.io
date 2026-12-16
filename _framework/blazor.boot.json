@@ -1,15 +1,18 @@
 {
   "mainAssemblyName": "Absentina.Browser",
   "resources": {
-    "hash": "sha256-Roys+Xgp21Gtj1K7LdJghV2Gevez2UVO4dhorOzYnuo=",
+    "hash": "sha256-GFnHvUSg/DD+OuoPm8EgqG4GDVxzCGOTShCwaajz5NI=",
     "jsModuleNative": {
-      "dotnet.native.js": "sha256-rT+rYeBIdExyJoLdNWV57twr14NEmWnS/dDMBnkdU9I="
+      "dotnet.native.js": "sha256-OyaG8r38WB6wptkEw9ZBMI0Y1D2vppuIO9yWZzKH/R4="
     },
     "jsModuleRuntime": {
       "dotnet.runtime.js": "sha256-yfeZF+44sm5Vmntzx5cJUWTQnreqOew1wNJPII7IWP4="
     },
     "wasmNative": {
-      "dotnet.native.wasm": "sha256-ppQJFs3ALl21TqU4WLfvobNeYJBIYux0WzCbYNxHUME="
+      "dotnet.native.wasm": "sha256-rtFkDPevsnN5DcC52BnPHfWw2ZGijidGXxbf2lsHC1k="
+    },
+    "wasmSymbols": {
+      "dotnet.native.js.symbols": "sha256-r2zUAcwv7lIqaDS0KNOazxUEr7/rHIDV5KlFtfjdAN4="
     },
     "icu": {
       "icudt_CJK.dat": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -18,7 +21,7 @@
     },
     "coreAssembly": {},
     "assembly": {
-      "Absentina.Browser.wasm": "sha256-8Cp5VY5YBaxXru888+zt4Nt278Ic3uhWkndtIVCzRd8=",
+      "Absentina.Browser.wasm": "sha256-TvtJTkHP2O+eLdrZLgYW/WKRW8BXVwFDGzo999kVaUA=",
       "Absentina.PaintedGround.wasm": "sha256-bf+fq2eotQAxQCyEeV6sSJdlZUa5TeW4zQjHsyuLfBE=",
       "BouncyCastle.Cryptography.wasm": "sha256-8mC7APSsGs0FMkkEBHWl0o0EX6jNdVFctGXNUF+1Em4=",
       "Kni.Platform.wasm": "sha256-qgtEE6LYU+gp62P1kHUSkjQslbhyT7kUKwmyC+Jop6s=",
