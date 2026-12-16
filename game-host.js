@@ -1,13 +1,6 @@
 let frame = 0;
 let running = false;
 
-// The client's saved files (login, settings, editor map), kept across visits (Core/BrowserStore.cs).
-window.absentinaStore = {
-    get(key) { return localStorage.getItem(key); },
-    set(key, value) { localStorage.setItem(key, value); },
-    remove(key) { localStorage.removeItem(key); }
-};
-
 window.absentina = {
     start(game) {
         const canvas = document.getElementById("theCanvas");
