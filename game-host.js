@@ -1,6 +1,22 @@
 let frame = 0;
 let running = false;
 
+// Runs the WebGL calls the game queued, in order, through KNI's own glue (Libs/GLBatch/Bridge.cs).
+// Each entry is: function id, object id, argument size in bytes, then the arguments.
+window.absentinaGL = {
+    flush(start, length) {
+        const module = globalThis.Module || Blazor.runtime.Module;
+        const functions = nkJSObject.funcMap, heap = module.HEAP32;
+        let i = start >> 2;
+        const end = (start + length) >> 2;
+        while (i < end) {
+            const size = heap[i + 2];
+            functions[heap[i]](heap[i + 1], module, (i + 3) << 2);
+            i += 3 + (size >> 2);
+        }
+    }
+};
+
 window.absentina = {
     start(game) {
         const canvas = document.getElementById("theCanvas");

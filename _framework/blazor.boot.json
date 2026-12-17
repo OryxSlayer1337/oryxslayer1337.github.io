@@ -1,15 +1,15 @@
 {
   "mainAssemblyName": "Absentina.Browser",
   "resources": {
-    "hash": "sha256-GFnHvUSg/DD+OuoPm8EgqG4GDVxzCGOTShCwaajz5NI=",
+    "hash": "sha256-cwrQWKoNqIjyBDHPIrnwjiNmoDnmQQ2Z0vC9lEuF7uA=",
     "jsModuleNative": {
-      "dotnet.native.js": "sha256-OyaG8r38WB6wptkEw9ZBMI0Y1D2vppuIO9yWZzKH/R4="
+      "dotnet.native.js": "sha256-lFPj+W328U+8PRGgW+8irDYXMUNuSyKlWJBdbMTgTwg="
     },
     "jsModuleRuntime": {
       "dotnet.runtime.js": "sha256-yfeZF+44sm5Vmntzx5cJUWTQnreqOew1wNJPII7IWP4="
     },
     "wasmNative": {
-      "dotnet.native.wasm": "sha256-rtFkDPevsnN5DcC52BnPHfWw2ZGijidGXxbf2lsHC1k="
+      "dotnet.native.wasm": "sha256-7L3t5TmQvdmaPz7Gok6srVfq23Z8vp6U4ihgQjdg9tc="
     },
     "wasmSymbols": {
       "dotnet.native.js.symbols": "sha256-r2zUAcwv7lIqaDS0KNOazxUEr7/rHIDV5KlFtfjdAN4="
@@ -21,7 +21,8 @@
     },
     "coreAssembly": {},
     "assembly": {
-      "Absentina.Browser.wasm": "sha256-TvtJTkHP2O+eLdrZLgYW/WKRW8BXVwFDGzo999kVaUA=",
+      "Absentina.Browser.wasm": "sha256-A4zjiR2wlzGtWss7pOWW4hJTD7GJv+0llkiFC80dYa4=",
+      "Absentina.GLBatch.wasm": "sha256-PyVzpua+2BIXSpBbUz/N/w2ZJbGZuL2FzgF9n+RlQ98=",
       "Absentina.PaintedGround.wasm": "sha256-bf+fq2eotQAxQCyEeV6sSJdlZUa5TeW4zQjHsyuLfBE=",
       "BouncyCastle.Cryptography.wasm": "sha256-8mC7APSsGs0FMkkEBHWl0o0EX6jNdVFctGXNUF+1Em4=",
       "Kni.Platform.wasm": "sha256-qgtEE6LYU+gp62P1kHUSkjQslbhyT7kUKwmyC+Jop6s=",
@@ -233,7 +234,7 @@
       "nkast.Wasm.Audio.wasm": "sha256-FFqMt2JQRIYoiguS/f5HdsCfR7mSfZRSjX9EYHu1WoY=",
       "nkast.Wasm.Canvas.wasm": "sha256-Btu9JZ0CAOlIl9uGkzCQQ0Igx0TAfStzT1YYiORZuno=",
       "nkast.Wasm.Dom.wasm": "sha256-6vX8NrM5O1zuv6ovomsCCGj4HTePy8xIUmbEFwn7xdE=",
-      "nkast.Wasm.JSInterop.wasm": "sha256-2jfZjFz6EcQ/ISpkeFJNIOzD/P1y9q1vTP4oVP1SVSs=",
+      "nkast.Wasm.JSInterop.wasm": "sha256-WzVwX0ekZPQrpYos+UJGv4gdp4biVhYo+ypAydUGYKc=",
       "nkast.Wasm.XHR.wasm": "sha256-fuEcIDqhO2C4A99UG469kJkPer/EQaiLHZZlvcdPr1E=",
       "nkast.Wasm.XR.wasm": "sha256-cye4StLmgMG/LDDccVdRpoxVjH+YosEzKB7CzD747Es="
     }
